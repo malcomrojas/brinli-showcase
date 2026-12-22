@@ -8,9 +8,9 @@ A full-stack educational web application for children ages 4–6, families, and 
 
 **Project by [Malcom Rojas](https://github.com/malcomrojas) · Live public beta · Active development since August 2026**
 
-| 7 playable games | 107 application tests | 5 SQL regression suites |
+| 7 playable games | 111 application tests | 5 SQL regression suites |
 | :---: | :---: | :---: |
-| Interactive early learning | December 2026 release validation | Database release validation |
+| Interactive early learning | Visual refinement release validation | Database release validation |
 
 ## Project overview
 
@@ -23,7 +23,7 @@ Brinli started as a single matching activity and evolved into a deployed educati
 | Touch-friendly interaction | Saved practice and rewards | Configurable activity sequences |
 | Personal learning pets | Personal learning dashboard | Shareable lessons and group summaries |
 
-The live library includes Space Quest, Match Garden, Pattern Path, Build-a-Word, Number Builder, Shape Studio, and Sound Safari. Additional activities are in development.
+The live library includes Space Quest, Match Garden, Pattern Path, Build-a-Word, Number Builder, Shape Studio, and Sound Safari. Story Trail, Science Sort, and Little Discoveries remain gated as upcoming activities.
 
 ## Technical stack
 
@@ -39,6 +39,7 @@ The live library includes Space Quest, Match Garden, Pattern Path, Build-a-Word,
 
 ## Engineering highlights
 
+- **Shared visual system:** Locally stored, licensed illustrations keep object clues consistent between games, and Lucide handles interface icons. The refresh preserves Pip, the learning pets, and the original game identities.
 - **Reusable learning engine:** Content, game logic, curriculum metadata, and progress events are separated for easier expansion.
 - **Configurable activities:** Match Garden supports objects, number ranges, and letter case options; collection settings respect each activity's supported capabilities.
 - **Account-based data architecture:** Adult identities are separated from child profiles. Personal and Professional experiences use the same account.
